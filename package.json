@@ -1,0 +1,21 @@
+{
+  "name": "flakeguard",
+  "version": "0.1.0",
+  "description": "Detect flaky tests by running your suite N times",
+  "type": "module",
+  "bin": {
+    "flakeguard": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "execa": "^9.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
